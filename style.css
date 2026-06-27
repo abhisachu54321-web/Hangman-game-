@@ -1,0 +1,276 @@
+/* --- Core Variables & Reset --- */
+:root {
+    --bg-dark: #0a0b10;
+    --panel-bg: rgba(20, 24, 35, 0.65);
+    --neon-blue: #00f3ff;
+    --neon-pink: #ff0055;
+    --neon-green: #39ff14;
+    --text-primary: #ffffff;
+    --text-muted: #8a99ad;
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Rajdhani', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: radial-gradient(circle at center, #16192b 0%, var(--bg-dark) 100%);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* --- Welcome Page Styles --- */
+.welcome-page {
+    background: radial-gradient(circle at center, #1e122d 0%, var(--bg-dark) 100%);
+}
+
+.welcome-container {
+    max-width: 500px;
+    padding: 40px 20px;
+}
+
+.logo-accent {
+    width: 60px;
+    height: 60px;
+    background: var(--neon-pink);
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    box-shadow: 0 0 20px var(--neon-pink);
+    animation: pulse 2s infinite alternate;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: var(--text-muted);
+    margin: 20px 0 40px 0;
+    line-height: 1.5;
+}
+
+.highlight {
+    color: var(--neon-pink);
+    font-weight: bold;
+}
+
+/* --- Main Layout Container --- */
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.game-header {
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: 38px;
+    letter-spacing: 4px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3), 0 0 20px var(--neon-blue);
+    margin-bottom: 15px;
+}
+
+/* --- Glassmorphism Game Card --- */
+.game-card {
+    background: var(--panel-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
+}
+
+/* --- The Word View --- */
+#word {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    letter-spacing: 16px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(255,255,255,0.6);
+    margin: 20px 0 35px 0;
+    padding-left: 16px; /* Balance letter-spacing offset */
+}
+
+/* --- Panels & Stats --- */
+.lives-badge {
+    display: inline-block;
+    font-family: var(--font-heading);
+    background: rgba(0, 0, 0, 0.4);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border: 1px solid rgba(0, 243, 255, 0.3);
+}
+
+#lives {
+    color: var(--neon-blue);
+    font-weight: bold;
+    text-shadow: 0 0 8px var(--neon-blue);
+}
+
+.stats-panel {
+    background: rgba(0,0,0,0.25);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-left: 3px solid var(--neon-pink);
+}
+
+.stat-box .stat-label {
+    display: block;
+    font-size: 13px;
+    font-family: var(--font-heading);
+    color: var(--text-muted);
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+#wrongLetters {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--neon-pink);
+    letter-spacing: 2px;
+    min-height: 28px;
+}
+
+/* --- Inputs --- */
+.input-area {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 65px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 24px;
+    text-align: center;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.4);
+}
+
+/* --- Premium Futuristic Buttons --- */
+.btn {
+    font-family: var(--font-heading);
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #7000ff, #ff0055);
+    color: #fff;
+    padding: 16px 36px;
+    font-size: 16px;
+    box-shadow: 0 0 25px rgba(255, 0, 85, 0.4);
+}
+.btn-primary:hover {
+    box-shadow: 0 0 35px rgba(255, 0, 85, 0.7);
+}
+
+.btn-action {
+    background: var(--neon-blue);
+    color: #000;
+}
+.btn-action:hover {
+    box-shadow: 0 0 15px var(--neon-blue);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+}
+.btn-secondary:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.btn-danger {
+    background: transparent;
+    border: 1px solid rgba(255, 0, 85, 0.3);
+    color: var(--neon-pink);
+}
+.btn-danger:hover {
+    background: rgba(255, 0, 85, 0.1);
+}
+
+/* --- Message Board --- */
+.game-msg {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    color: var(--neon-blue);
+    text-transform: uppercase;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 25px;
+}
+
+/* --- Animations --- */
+@keyframes pulse {
+    from { transform: scale(1); opacity: 0.8; }
+    to { transform: scale(1.1); opacity: 1; box-shadow: 0 0 30px var(--neon-pink); }
+}
+/* --- Hint Styles --- */
+.hint-container {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.hint-title {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 11px;
+    color: var(--neon-blue);
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+#hint {
+    font-size: 18px;
+    color: var(--text-muted);
+    font-weight: 500;
+    line-height: 1.4;
+}

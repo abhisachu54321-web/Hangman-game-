@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Hangman - Active Session</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <header class="game-header">
+        <h1>NEON HANGMAN</h1>
+        <div class="lives-badge">
+            LIVES STATUS: <span id="lives">6</span> / 6
+        </div>
+    </header>
+
+    <div class="game-card">
+        <!-- The Secret Word Display -->
+        <h2 id="word">_ _ _ _</h2>
+
+        <!-- The Hint Display Section -->
+        <div class="hint-container">
+            <span class="hint-title">DECRYPTION HINT:</span>
+            <p id="hint">Loading deciphering metrics...</p>
+        </div>
+
+        <!-- Stats Section arranged clean side-by-side -->
+        <div class="stats-panel">
+            <div class="stat-box">
+                <span class="stat-label">CORRUPT LETTERS</span>
+                <p id="wrongLetters" class="none-yet">None</p>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-area">
+            <input type="text" id="letterInput" maxlength="1" placeholder="X" autocomplete="off">
+            <button class="btn btn-action" onclick="guessLetter()">GUESS</button>
+        </div>
+
+        <!-- System Messages -->
+        <h2 id="message" class="game-msg">SYSTEM READY</h2>
+
+        <!-- Control Actions -->
+        <div class="controls">
+            <button class="btn btn-secondary" onclick="restartGame()">REBOOT</button>
+            <button class="btn btn-danger" onclick="closeGame()">TERMINATE</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

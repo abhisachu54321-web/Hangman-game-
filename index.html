@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Hangman - Initialize</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium futuristic typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="welcome-page">
+
+    <div class="welcome-container">
+        <div class="logo-accent"></div>
+        <h1>NEON HANGMAN</h1>
+        <p class="subtitle">A futuristic terminal word game. You have exactly <span class="highlight">6 structural lives</span> before system critical failure.</p>
+        
+        <button class="btn btn-primary" onclick="startGame()">
+            <span>INITIALIZE CORE</span>
+        </button>
+    </div>
+
+    <script>
+        function startGame() {
+            window.location.href = "hangman.html";
+        }
+    </script>
+
+</body>
+</html>
